@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101923"><title>RingWorld — Rotating Colony Sandbox</title><link rel="stylesheet" href="./style.css"></head>
+<body><main id="rw"><header><div><strong class="brand">RING WORLD</strong><small>HABITAT 01 / PHYSICS SANDBOX</small></div><nav><button id="first" class="active">探索視点</button><button id="map">全体図</button></nav></header>
+<section class="screen"><canvas id="world" tabindex="0" aria-label="リング型コロニーの3Dビュー"></canvas><div id="loc">居住区</div><div id="msg">画面をクリックして探索開始</div></section>
+<section class="stats"><div class="stat"><small>人工重力</small><b id="grav">1.00 G</b></div><div class="stat"><small>高度</small><b id="alt">0 m</b></div><div class="stat"><small>移動速度</small><b id="vel">0 m/s</b></div><div class="stat"><small>時刻</small><b id="clock">12:00</b></div></section>
+<section class="controls"><button data-key="a">◀ 左</button><button data-key="w">▲ 前進</button><button data-key="s">▼ 後退</button><button data-key="d">右 ▶</button><button data-key=" ">上昇 / 跳躍</button><button data-key="c">下降</button></section>
+<section class="controls"><button id="jet" class="active">飛行 ON</button><button id="brake">減速</button><button id="hub">中央へ移動</button><button id="reset">地上に戻る</button></section>
+<section class="settings"><label>回転重力 <input id="g" type="range" min="0" max="150" value="100"><span id="gv">1.00 G</span></label><label>昼夜 <input id="day" type="range" min="0" max="24" step=".25" value="12"></label></section>
+<p class="hint">WASD：移動・旋回　Space：上昇／ジャンプ　C：下降　Shift：加速　B：減速<br>画面ドラッグ：視点変更。飛行OFFで人工重力による落下を体験できます。</p></main><script type="module" src="./src/main.js"></script></body></html>
